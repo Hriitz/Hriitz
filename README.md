@@ -240,12 +240,6 @@ mindmap
   <img src="https://streak-stats.demolab.com?user=Hriitz&background=1e1e2e&border=313244&stroke=cba6f7&ring=f5c2e7&fire=f9e2af&currStreakNum=cdd6f4&sideNums=cdd6f4&currStreakLabel=f5c2e7&sideLabels=cdd6f4&dates=a6adc8&hide_border=true" alt="streak"/>
 </div>
 
-### Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hriitz&bg_color=1e1e2e&color=cdd6f4&line=f5c2e7&point=b4befe&area=true&hide_border=true&custom_title=Contribution%20graph%20%E2%80%94%20last%2031%20days&radius=8" alt="activity"/>
-</div>
-
 ### Contributions (3D)
 
 <div align="center">
@@ -259,38 +253,6 @@ mindmap
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hriitz/Hriitz/output/github-snake.svg"/>
   <img alt="snake animation" src="https://raw.githubusercontent.com/Hriitz/Hriitz/output/github-snake.svg"/>
 </picture>
-
----
-
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--                                 TROPHIES                                 -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-
-## Trophies
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Hriitz&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="trophies"/>
-  </a>
-</div>
-
----
-
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-<!--                              THIS WEEK'S WORK                            -->
-<!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
-
-## This week's coding
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 23 October 2026 - To: 30 October 2026
-
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
 
 ---
 
