@@ -41,10 +41,7 @@ I like problems where distributed systems meet money — payments, webhooks, rea
 
 Lately: a lot of agentic coding. Claude Code is my daily driver.
 
-Building on the side:
-
-- **Njord** : personal finance, done right
-- **Globradar** : market alerts without the Bloomberg tax
+On the side, I build [Pokémon Spread Lab](#pokémon-spread-lab) for doubles team planning and [Sprite Studio](#sprite-studio) for animation work. My other projects include [Njord](#njord) for personal finance and [Globradar](#globradar) for market alerts.
 
 Bias: simple APIs, idempotency > retries, logs you'll thank at 2 AM.
 
@@ -104,6 +101,24 @@ Claude Code as daily driver. AI agents as a force multiplier.
 ## Projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+### Pokémon Spread Lab
+I built an offline team planner for Pokémon Champions doubles. It finds the fewest stat points a Pokémon needs to survive a hit or secure a knockout. I check supported damage rolls against Smogon's reference calculator.
+
+`Rust` · `Axum` · `Next.js` · `SQLite`
+
+</td>
+<td width="50%" valign="top">
+
+### Sprite Studio
+I built a tool that packs transparent PNG frames into sprite sheets and lets me step through the exported animation offline. I also train and evaluate PyTorch upscaling models, checking transparency and color and looking for edges that flicker between frames.
+
+`TypeScript` · `Node.js` · `Python` · `PyTorch`
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -192,7 +207,9 @@ mindmap
       Go
       Python
       TypeScript
+      Rust
     Backend
+      Axum
       Goa
       Gin
       FastAPI
